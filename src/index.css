@@ -1,0 +1,74 @@
+@import url(https://fonts.googleapis.com/css?family=Cormorant+Garamond:300,regular,500,600,700,300italic,italic,500italic,600italic,700italic);
+@import url(https://fonts.googleapis.com/css?family=Jost:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-size: 62.5%;
+  --navbar-background: #dabea2;
+  --navbar-link: #3a2a1d;
+  --navbar-link-hover: #a85d3a;
+  --footer-background: #dabea2;
+  --footer-link: #3a2a1d;
+  --button-background: #3a2a1d;
+  --border-navbar: #c4a279;
+  --bg-body: #f8f3ed; /* sıcak krem — beyaz değil, paletle uyumlu */
+  --bg-card: #ffffff;
+
+  --sand-50: #f9f5f0;
+  --sand-100: #f0e6db;
+  --sand-200: #e5d1bd;
+  --sand-300: #dabea2; /* base */
+  --sand-400: #cca67f;
+  --sand-500: #be8c5b;
+  --sand-600: #a47341;
+  --sand-700: #805933;
+  --sand-800: #624527;
+  --sand-900: #49331d;
+
+  --dark: #1a1612; /* Ana koyu arka plan */
+  --dark-2: #110e0b; /* Footer */
+  --dark-3: #2a2218; /* Kart arka planı */
+  --cream: #f7efe2; /* Ana açık renk */
+  --gold: #b8976a; /* Ana vurgu */
+  --gold-light: #d4b896; /* Hover */
+  --warm-gray: #8a7e72; /* İkincil metin */
+  --border: rgba(184, 151, 106, 0.2); /* Çizgiler */
+  --box-color: #eeeae4;
+  --border-color-2: #eeeae4e6;
+  --font1: "Cormorant Garamond", serif; /* Başlıklar */
+  --font2: "Jost", sans-serif; /* Paragraflar */
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--bg-body);
+}
+
+.App {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* Sayfalar arasındaki içerik büyüsün, footer alta itilsin */
+.page-content {
+  flex: 1;
+  padding-top: 10rem;
+}
