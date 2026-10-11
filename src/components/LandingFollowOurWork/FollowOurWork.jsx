@@ -33,6 +33,11 @@ const GALLERY = [
     src: unsplash("photo-1634480257305-7f4ca3582e6a"),
     alt: "Herrenschnitt bei Blanche",
   },
+  {
+    // Hair Spies – saç boyama
+    src: unsplash("photo-1634480258143-ffb5e6df0029"),
+    alt: "Haarfärbung bei Blanche",
+  }
 ];
 
 function FollowOurWork() {
